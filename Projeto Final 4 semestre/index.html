@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extrato de Compras - TechMarket</title>
+    <link rel="stylesheet" href="extrato.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Meu Extrato</h1>
+        <p>Saldo Atual: R$ 12.500,00</p>
+    </header>
+
+    <section class="extrato-container">
+        <div class="transacao-item" data-valor="250.00">
+            <div class="transacao-header">
+                <span class="data">24 NOV</span>
+                <span class="descricao">Compra Online (TechGadgets)</span>
+            </div>
+            <div class="valor negativo">- R$ 250,00</div>
+        </div>
+        
+        <div class="transacao-item destaque" data-valor="5500.00">
+            <div class="transacao-header">
+                <span class="data">20 NOV</span>
+                <span class="descricao">Recebimento (Transferência TED)</span>
+            </div>
+            <div class="valor positivo">R$ 5.500,00</div>
+        </div>
+        
+        <div class="transacao-item" data-valor="1000.00">
+            <div class="transacao-header">
+                <span class="data">18 NOV</span>
+                <span class="descricao">Pagamento de Pedido</span>
+            </div>
+            <div class="valor positivo">+ R$ 1.000,00</div>
+        </div>
+    </section>
+
+    <button id="load-more" aria-label="Carregar mais transações">Carregar Mais</button>
+
+</body>
+</html>

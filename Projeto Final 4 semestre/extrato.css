@@ -1,0 +1,88 @@
+/* -------------------------------------- */
+/* 1. Estilos Base (MOBILE FIRST - Padrão) */
+/* -------------------------------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+.extrato-container {
+    padding: 10px 15px;
+}
+
+.transacao-item {
+    display: flex;
+    justify-content: space-between; /* Alinha header à esquerda e valor à direita */
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    background-color: #fff;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.transacao-header {
+    display: flex;
+    flex-direction: column; /* Empilha Data e Descrição verticalmente no mobile */
+    flex-grow: 1; /* Permite que o header ocupe o espaço restante */
+    padding-right: 10px;
+}
+
+.data {
+    font-size: 0.8em;
+    color: #888;
+    font-weight: 500;
+}
+
+.descricao {
+    font-size: 0.95em;
+    font-weight: 600;
+}
+
+.valor {
+    font-size: 1em;
+    font-weight: bold;
+    min-width: 90px;
+    text-align: right;
+    word-break: break-word; /* Garante que valores altos não vazem do layout */
+}
+
+.negativo { color: #cc0000; } /* Débito em vermelho */
+.positivo { color: #008000; } /* Crédito em verde */
+
+/* -------------------------------------- */
+/* 2. DESTAQUE DE TRANSAÇÕES > R$ 5.000  */
+/* -------------------------------------- */
+.transacao-item.destaque {
+    border: 3px solid #ffc107; /* Borda de destaque (Amarelo/Ouro) */
+    background-color: #fffde7; /* Fundo mais claro para chamar a atenção  */
+    padding: 12px;
+    margin: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.transacao-item.destaque .descricao {
+    color: #333;
+}
+
+/* -------------------------------------- */
+/* 3. Media Query para Tablet e Desktop (Acima de 600px) */
+/* -------------------------------------- */
+@media (min-width: 600px) {
+    .transacao-item {
+        /* Layout mais horizontal e espaçado em telas maiores */
+        padding: 20px 15px;
+    }
+    .transacao-header {
+        flex-direction: row; /* Coloca Data e Descrição lado a lado */
+        gap: 25px;
+    }
+    .data {
+        min-width: 80px; /* Garante alinhamento das datas */
+    }
+    .descricao {
+        flex-grow: 1;
+    }
+}

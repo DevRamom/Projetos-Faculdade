@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Signo Zodiacal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Descubra Seu Signo Zodiacal</h1>
+        <form id="formulario-signo">
+            <label for="dataNascimento">Data de Nascimento:</label>
+            <input type="date" id="dataNascimento" required>
+            <button type="submit" id="consultarBtn">Consultar Signo</button>
+        </form>
+
+        <div id="resultado-signo" class="hidden">
+            <h2>Seu Signo é: <span id="signoNome"></span></h2>
+            <p><strong style="color: #007bff;">Período:</strong> <span id="signoPeriodo"></span></p>
+            <p><strong style="color: #007bff;">Elemento:</strong> <span id="signoElemento"></span></p>
+            <p><strong style="color: #007bff;">Características:</strong> <span id="signoDescricao"></span></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

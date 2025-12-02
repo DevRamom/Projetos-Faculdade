@@ -1,0 +1,120 @@
+/* -------------------------------------- */
+/* 1. Reset e Estilos Globais (Mobile First) */
+/* -------------------------------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* Fundo suave */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinha o conteúdo no topo, mas centralizado */
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px; /* Limite para telas maiores */
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+h1 {
+    color: #007bff; /* Azul primário */
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* -------------------------------------- */
+/* 2. Estilos do Formulário e Campos */
+/* -------------------------------------- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que padding não estoure a largura */
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* -------------------------------------- */
+/* 3. Feedback Visual (Passo 5) */
+/* -------------------------------------- */
+.mensagem-erro {
+    color: #dc3545; /* Vermelho forte para erro */
+    font-size: 0.85em;
+    margin-top: 5px;
+    height: 15px; /* Reserva espaço para evitar que o layout 'pule' */
+}
+
+/* Indicador de Validação OK */
+.input-success {
+    border-color: #28a745 !important; /* Verde para sucesso */
+}
+
+.input-error {
+    border-color: #dc3545 !important; /* Vermelho para erro */
+}
+
+/* -------------------------------------- */
+/* 4. Botão de Submissão */
+/* -------------------------------------- */
+#btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+#btn-submit:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+/* Estilo para botão desabilitado */
+#btn-submit:disabled {
+    background-color: #a8d0ff; /* Cor mais clara */
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* -------------------------------------- */
+/* 5. Media Query para Desktop (Melhoria) */
+/* -------------------------------------- */
+@media (min-width: 600px) {
+    .container {
+        padding: 30px;
+        margin-top: 50px;
+    }
+}
